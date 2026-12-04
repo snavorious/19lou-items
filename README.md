@@ -1,7 +1,7 @@
 # 19lou-items
 
 The seeder half of a two-stage ArchiveTeam-style project for 19lou.com.
-[`19lou-grab`](https://github.com/kanuvutiq/19lou-grab)'s `pipeline.py` is
+[`19lou-grab`](https://github.com/snavorious/19lou-grab)'s `pipeline.py` is
 stage two: it consumes `thread:<fid>:<tid>` items a tracker hands it.
 This is stage one.
 
